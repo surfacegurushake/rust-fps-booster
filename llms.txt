@@ -1,0 +1,54 @@
+# Rust FPS Booster
+
+> Rust FPS Booster is a free, open-source Rust FPS booster and stutter fix for Windows 10 and 11 that sizes the gc.buffer memory buffer from your RAM, applies client.cfg graphics presets, removes placebo Steam launch options and measures frame time before and after.
+
+Rust FPS Booster is a desktop app for players of Rust, the Facepunch survival game, who get freezes and low FPS on busy servers. It records every frame time and sorts the spikes into three causes: garbage collection pauses, asset streaming, and CPU load on big servers.
+
+It applies fixes that settings can make: a larger gc.buffer memory buffer (4096 with 32 GB of RAM, 2048 with 16 GB, default with 8 GB), client.cfg graphics presets (Potato, Raid ready, Balanced), Steam launch options that still do something (-gc.buffer, -window-mode exclusive, -nolog) and a few Windows options. It shows every value before writing anything and backs up first.
+
+It does not fix network lag (rubberbanding, high ping), which comes from the connection or the server. It never starts, opens, reads or injects into the Rust process, never touches game files and has no overlay.
+
+## Key facts
+
+- Price: free, no paid tier, no account, no ads, no telemetry
+- License: MIT
+- Platforms: Windows 10 and 11 (64-bit), Steam version of Rust; no macOS or Linux in 1.0
+- Version: 1.0.0 (installer and portable zip)
+- Requirements: Rust installed through Steam, about 40 MB of disk space; writing launch options directly needs Steam to be closed, otherwise the app copies the line for you to paste
+- What it changes: values in Rust\cfg\client.cfg, Steam launch options for Rust, Windows Game Mode, hardware-accelerated GPU scheduling, power plan and Game Bar background recording
+- What it never touches: the Rust process, game files, texture quality, resolution, FOV
+- Anti-cheat: Rust uses Easy Anti-Cheat. The app only changes what you could change by hand in the game menu, Steam or Windows Settings. Nobody but Facepunch can promise anything about bans, so the project makes no such promise.
+- Built with: Tauri 2, TypeScript, Rust (the language)
+- Languages: English and Spanish
+
+## Features
+
+- gc.buffer memory cleanup buffer sized from installed RAM
+- client.cfg graphics presets: Potato, Raid ready, Balanced, with the FPS cost of each setting
+- Steam launch options cleanup that removes placebo flags (-high, -cpuCount, -exThreads, -malloc=system, -maxMem)
+- Frame-time benchmark with average FPS, 1% low, freezes over 50 ms and worst frame
+- Backups with a diff view and one-click restore; the original backup is never deleted automatically
+- Re-apply the preset after Rust updates rewrite client.cfg
+- Reference test PC example (Ryzen 5 5600, RTX 3060, 32 GB, large base loop on a 200-player server): average 96 to 131 FPS, 1% low 38 to 84, freezes over 50 ms 23 to 2; results on other PCs differ
+
+## Common questions
+
+- Is Rust FPS Booster free? — Yes. It is free and open source under the MIT license, with no paid tier, no account, no ads and no telemetry.
+- Can I get banned by Easy Anti-Cheat for using Rust FPS Booster? — Nobody can guarantee that for any tool. The app only changes client.cfg, Steam launch options and Windows settings, and it never touches the Rust process or game files.
+- What does gc.buffer do in Rust? — It sets how much memory headroom the game keeps before the garbage collector runs. Larger values mean fewer collection freezes and more RAM use.
+- What are the best Rust launch options? — -gc.buffer 4096 -window-mode exclusive -nolog, with 2048 instead of 4096 on 16 GB of RAM. Flags such as -high, -cpuCount, -exThreads, -malloc=system and -maxMem showed no measurable gain in the project's tests.
+- Why does Rust stutter even with high FPS? — Because average FPS hides single long frames. In Rust, freezes of 50 to 150 ms mostly come from garbage collection, asset streaming and CPU load on full servers.
+- Where is the Rust client.cfg file? — In the game folder: steamapps\common\Rust\cfg\client.cfg. The app finds it through your Steam library.
+- Will it fix rubberbanding or high ping? — No. That is network lag from your connection or the server; the app fixes frame lag on your PC.
+- How do I undo the changes? — Open Backups, pick Original settings and click Restore.
+- Does it work on macOS or Linux? — No, not in 1.0. It is a Windows app for the Steam version of Rust.
+
+## Links
+
+- [README](https://github.com/surfacegurushake/rust-fps-booster#readme): diagnosis, the fixes with measured effect, install, anti-cheat notes and FAQ
+- [Download](https://github.com/surfacegurushake/rust-fps-booster/releases/latest): installer, portable zip and SHA256SUMS.txt
+- [README en español](https://github.com/surfacegurushake/rust-fps-booster/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/surfacegurushake/rust-fps-booster/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/surfacegurushake/rust-fps-booster/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/surfacegurushake/rust-fps-booster/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/surfacegurushake/rust-fps-booster/blob/main/README.th.md): Thai version of the README

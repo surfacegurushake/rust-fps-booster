@@ -1,0 +1,25 @@
+{
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devPath": "http://localhost:1420",
+    "distDir": "../dist"
+  },
+  "package": {
+    "productName": "Rust FPS Booster",
+    "version": "1.0.4"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": false
+    },
+    "windows": [],
+    "security": {
+      "csp": null
+    },
+    "bundle": {
+      "active": true,
+      "targets": "all"
+    }
+  }
+}

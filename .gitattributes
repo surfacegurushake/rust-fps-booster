@@ -1,0 +1,6 @@
+*.html linguist-generated=true
+*.svg linguist-generated=true
+*.md linguist-generated=true
+*.json linguist-generated=true
+*.css linguist-vendored=true
+*.txt linguist-generated=true

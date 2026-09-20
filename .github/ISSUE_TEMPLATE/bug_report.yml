@@ -1,0 +1,64 @@
+name: Bug report
+description: Something isn't working in Rust FPS Booster
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/surfacegurushake/rust-fps-booster/issues) first.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no personal data.
+        Network lag (rubberbanding, high ping) is not something this app can fix; check the Frame time screen first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Apply Raid ready  2. Start Rust  3. Graphics settings are back to default"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Boost / Apply
+        - Memory cleanup buffer (gc.buffer)
+        - Graphics (client.cfg)
+        - Launch options
+        - Frame time benchmark
+        - Backups / restore
+        - Windows options
+        - Settings
+        - Installer / updates
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Rust FPS Booster version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: hw
+    attributes:
+      label: CPU / GPU / RAM
+      placeholder: "Ryzen 5 5600 · RTX 3060 · 32 GB"
+  - type: input
+    id: bench
+    attributes:
+      label: Benchmark before and after (if you ran it)
+      placeholder: "Avg 96 → 131, 1% low 38 → 84, freezes 23 → 2"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics / log
+      render: shell

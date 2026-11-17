@@ -1,0 +1,30 @@
+name: Feature request or new fix
+description: Suggest a fix, setting or improvement for Rust FPS Booster
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "On wipe day my game freezes every time I…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: If it is a new fix, name the exact client.cfg value, launch option or Windows option, and how to undo it.
+  - type: textarea
+    id: bench
+    attributes:
+      label: Measured effect
+      description: Before and after on the same 2-minute route (average FPS, 1% low, freezes over 50 ms). Unmeasured fixes can't be accepted.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea only changes client.cfg values, launch options or Windows options (no injection, no memory access, no game file changes)
+          required: true

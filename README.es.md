@@ -282,7 +282,6 @@ No en la versión 1.0. Es una app de Windows para la versión de Steam de Rust.
 <img src="https://img.shields.io/badge/TypeScript-5-2a2624?style=flat-square&labelColor=171514" alt="TypeScript">
 <img src="https://img.shields.io/badge/Rust%20(el%20lenguaje)-stable-2a2624?style=flat-square&labelColor=171514" alt="Lenguaje de programación Rust">
 
-Sí, un booster de FPS para Rust escrito en Rust. El diseño de la interfaz está en [`design/`](design/DESIGN.md).
 
 ## Contribuir
 

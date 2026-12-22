@@ -293,7 +293,6 @@ Rust FPS Booster أداة مجانية ومفتوحة المصدر لرفع FPS 
 <img src="https://img.shields.io/badge/TypeScript-5-2a2624?style=flat-square&labelColor=171514" alt="TypeScript">
 <img src="https://img.shields.io/badge/Rust%20(the%20language)-stable-2a2624?style=flat-square&labelColor=171514" alt="لغة البرمجة Rust">
 
-نعم، أداة لرفع FPS في Rust مكتوبة بلغة Rust. يوجد تصميم الواجهة في [`design/`](design/DESIGN.md).
 
 <a id="contributing"></a>
 ## المساهمة

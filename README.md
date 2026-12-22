@@ -280,7 +280,6 @@ No, not in 1.0. It is a Windows app for the Steam version of Rust.
 <img src="https://img.shields.io/badge/TypeScript-5-2a2624?style=flat-square&labelColor=171514" alt="TypeScript">
 <img src="https://img.shields.io/badge/Rust%20(the%20language)-stable-2a2624?style=flat-square&labelColor=171514" alt="Rust programming language">
 
-Yes, a Rust FPS booster written in Rust. The UI design lives in [`design/`](design/DESIGN.md).
 
 ## Contributing
 

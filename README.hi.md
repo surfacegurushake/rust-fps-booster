@@ -290,7 +290,6 @@ Rust में Easy Anti-Cheat है। Rust FPS Booster सिर्फ़ व
 <img src="https://img.shields.io/badge/TypeScript-5-2a2624?style=flat-square&labelColor=171514" alt="TypeScript">
 <img src="https://img.shields.io/badge/Rust%20(the%20language)-stable-2a2624?style=flat-square&labelColor=171514" alt="Rust प्रोग्रामिंग भाषा">
 
-जी हां, Rust भाषा में लिखा गया एक Rust FPS booster। UI डिज़ाइन [`design/`](design/DESIGN.md) में है।
 
 <a id="contributing"></a>
 ## योगदान

@@ -290,7 +290,6 @@ Rust ใช้ Easy Anti-Cheat ส่วน Rust FPS Booster ทำเฉพา�
 <img src="https://img.shields.io/badge/TypeScript-5-2a2624?style=flat-square&labelColor=171514" alt="TypeScript">
 <img src="https://img.shields.io/badge/Rust%20(the%20language)-stable-2a2624?style=flat-square&labelColor=171514" alt="ภาษาโปรแกรม Rust">
 
-ใช่แล้ว โปรแกรมเพิ่ม FPS เกม Rust ที่เขียนด้วยภาษา Rust งานออกแบบ UI อยู่ใน [`design/`](design/DESIGN.md)
 
 <a id="contributing"></a>
 ## ร่วมพัฒนา

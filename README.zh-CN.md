@@ -290,7 +290,6 @@ Rust 使用 Easy Anti-Cheat。Rust FPS Booster 只做你手动也能做的事：
 <img src="https://img.shields.io/badge/TypeScript-5-2a2624?style=flat-square&labelColor=171514" alt="TypeScript">
 <img src="https://img.shields.io/badge/Rust%20(the%20language)-stable-2a2624?style=flat-square&labelColor=171514" alt="Rust 编程语言">
 
-没错，这是一款用 Rust 写的 Rust 帧数提升工具。界面设计文档在 [`design/`](design/DESIGN.md)。
 
 <a id="contributing"></a>
 ## 参与贡献

@@ -1,6 +1,6 @@
 [package]
 name = "rust_fps_booster"
-version = "1.0.4"
+version = "1.0.5"
 description = "Rust FPS Booster"
 authors = ["surfacegurushake"]
 license = "MIT"

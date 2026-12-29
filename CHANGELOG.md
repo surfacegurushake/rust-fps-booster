@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.0.9 — 29 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Best Rust settings per GPU class
+- FSR presets per resolution
+
 ## 1.0.8 — 28 December 2026
 
 A maintenance release.
